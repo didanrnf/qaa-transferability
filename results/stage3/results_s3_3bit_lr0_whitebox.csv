@@ -1,0 +1,2 @@
+substitute,attack,clean_acc,whitebox_asr
+3bit_QAA_13151,pgd,0.9157,1.0
