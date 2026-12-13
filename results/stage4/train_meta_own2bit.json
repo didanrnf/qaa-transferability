@@ -1,0 +1,28 @@
+{
+ "args": {
+  "epochs": 30,
+  "arch": "resnet56",
+  "start_epoch": 0,
+  "batch_size": 128,
+  "lr": 0.04,
+  "momentum": 0.9,
+  "weight_decay": 2e-05,
+  "print_freq": 100,
+  "resume": false,
+  "evaluate": false,
+  "cifar_type": 10,
+  "init": "checkpoints\\apot\\resnet56_3bit\\model_best.pth.tar",
+  "device": "0",
+  "bit": 2,
+  "stochastic": false,
+  "ckpt_id": "120603",
+  "sched": "cos_iter",
+  "lr_scale": 1.0,
+  "end_ratio": 0.0,
+  "drop_at": 0.5,
+  "seed": 0,
+  "qat_from": "checkpoints\\apot\\resnet56_3bit\\model_best.pth.tar",
+  "avg_last": 0
+ },
+ "final_test_acc": 91.11
+}

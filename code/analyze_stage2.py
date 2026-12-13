@@ -1,7 +1,7 @@
-"""2단계 측정: 대체 모델 내부 지표 (학습·공격 없음)
+"""대체 모델 내부 지표 측정 (학습·공격 없음). 2단계에서 만들었고 3·4단계에서도 --bit 를 바꿔 쓴다.
 
 대체 모델마다 다음을 잰다.
-  1) 모드별 정상 정확도·손실: 2-bit 활성값 모드(q), 32-bit 활성값 모드(fp)  [테스트 10,000장]
+  1) 모드별 정상 정확도·손실: 저비트(--bit) 활성값 모드(q), 32-bit 활성값 모드(fp)  [테스트 10,000장]
   2) 입력 기울기 지표 [테스트 앞 --n_grad 장]
      - cos_mode   : 두 모드 기울기의 코사인 유사도
      - cos_t_*    : 대체 모델 기울기와 타겟 5종 기울기의 코사인 유사도 평균 (q, fp, comb)
@@ -10,7 +10,11 @@
   3) QAA 전 모델 대비 변화: 가중치 상대 L2 거리, 양자화 코드가 바뀐 가중치 비율,
      양자화 스케일(alpha) 평균, BN 통계 상대 변화
 
+타겟 기울기는 --target_std orig(기본, 원 코드 evaluate.py 의 정규화) 또는 fixed(타겟의 학습 시 정규화)로 계산한다.
+대체 모델 쪽 지표(정확도, cos_mode, 가중치 변화)는 이 옵션과 무관하다.
+
 예) python analyze_stage2.py --ids pre fp32 13011 13012 --out stage2_metrics.csv
+    python analyze_stage2.py --target_std fixed --ids pre 13011 --out stage8_metrics_2bit.csv
 """
 import argparse
 import csv
@@ -24,16 +28,16 @@ import torch.nn.functional as F
 import torchvision
 import torchvision.transforms as transforms
 
-from s2_common import Normalize, load_surrogate, set_act_quant, quant_convs, exists
+from s2_common import Normalize, STD, TARGET_STD, load_surrogate, set_act_quant, quant_convs, exists
 
 TARGETS = ['resnet18', 'resnet50', 'vgg19_bn', 'densenet121', 'mobilenet_v2']
 
 
-def load_target(arch):
+def load_target(arch, std=STD):
     from utils import load_model
     ns = argparse.Namespace(quantize_method='standard_fp', arch=arch, ckpt_dir='./checkpoints',
                             w_bit=32, a_bit=32, stochastic=False, ckpt_name='')
-    return nn.Sequential(Normalize(), load_model(ns)).cuda().eval()
+    return nn.Sequential(Normalize(std), load_model(ns)).cuda().eval()
 
 
 @torch.no_grad()
@@ -109,6 +113,8 @@ def main():
     ap.add_argument('--ids', nargs='+', required=True, help="'pre', 'fp32', QAA ID (예: 13011, 13011bn, 13161avg)")
     ap.add_argument('--bit', type=int, default=2)
     ap.add_argument('--n_grad', type=int, default=1000)
+    ap.add_argument('--target_std', choices=['orig', 'fixed'], default='orig',
+                    help='타겟 입력 정규화: orig = 원 코드 evaluate.py 와 같은 값, fixed = 타겟 모델의 학습 시 값')
     ap.add_argument('--out', default='stage2_metrics.csv')
     args = ap.parse_args()
 
@@ -119,10 +125,10 @@ def main():
     Y = torch.tensor([test_set[i][1] for i in range(args.n_grad)])
 
     t0 = time.time()
-    print('[targets] input gradients ...', flush=True)
+    print('[targets] input gradients (target_std = {}) ...'.format(args.target_std), flush=True)
     G_t = {}
     for a in TARGETS:
-        G_t[a] = input_grads(load_target(a), X, Y)
+        G_t[a] = input_grads(load_target(a, TARGET_STD if args.target_std == 'fixed' else STD), X, Y)
         torch.cuda.empty_cache()
     pair = [cos(G_t[a], G_t[b]) for i, a in enumerate(TARGETS) for b in TARGETS[i + 1:]]
     print('[targets] done ({:.0f}s), mean target-target cos = {:.4f}'.format(time.time() - t0, sum(pair) / len(pair)))

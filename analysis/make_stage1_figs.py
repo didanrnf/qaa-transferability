@@ -1,6 +1,17 @@
+"""1단계 그림: fig_const_lr.png (고정 학습률), fig_schedules.png (학습률 조건 전체).
+usage: python make_stage1_figs.py <results/stage1> <출력 폴더>
+  2-bit QAA 전 모델의 기준선은 <results/stage1>/../presentation/p0_default_and_epochs.csv 에서 읽는다.
+  results/fixed_norm/stage1 을 주면 타깃 정규화를 고친 재평가 값으로 그린다.
+"""
 import sys, pandas as pd, numpy as np, matplotlib
 matplotlib.use('Agg'); import matplotlib.pyplot as plt
 res, out = sys.argv[1], sys.argv[2]
+__import__('os').makedirs(out, exist_ok=True)   # 출력 폴더가 없으면 만든다
+def pre2(folder):
+    """2-bit QAA 전 모델(저비트 모드만)의 PGD 전이 성공률: 발표 이전 결과 CSV에서 읽는다."""
+    p=pd.read_csv(f'{folder}/p0_default_and_epochs.csv'); p=p[(p.substitute=='2bit_preQAA')&(p.attack=='pgd')]
+    return p.drop_duplicates('target').asr_percent.mean()
+PRE=pre2(f'{res}/../presentation')
 d=pd.concat([pd.read_csv(f'{res}/results_s1{x}.csv') for x in 'ABC'])
 w=pd.concat([pd.read_csv(f'{res}/results_s1{x}_whitebox.csv') for x in 'ABC'])
 for x in (d,w):
@@ -8,6 +19,7 @@ for x in (d,w):
 asr=d.groupby(['cfg','seed']).asr_percent.mean()
 acc=w.set_index(['cfg','seed']).clean_acc*100
 def st(s,c): v=s.loc[c]; return v.mean(), v.std(ddof=1), len(v)
+LR0=asr.loc['15'].mean()   # 학습률 0 (13151): QAA 전 가중치를 교대 모드로 공격
 INK='#191919'; SUB='#666666'; GRID='#e6e6e6'; BLUE='#257de0'; ORANGE='#f47230'; GRAY='#8c8c8c'
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':9,'axes.edgecolor':SUB,'axes.labelcolor':INK,
     'xtick.color':SUB,'ytick.color':SUB,'axes.spines.top':False,'axes.spines.right':False})
@@ -24,9 +36,9 @@ for ax,s,yl,ref in [(a1,asr,'Transfer ASR (%)',True),(a2,acc,'Substitute clean a
     if ref: ax.text(0.00042,cm-cs-1.0,'cos_iter 0.04→0 (n=5)',color=INK,fontsize=8)
     else: ax.text(0.04,cm+cs+0.3,'cos_iter 0.04→0 (n=5)',color=INK,fontsize=8,ha='right')
     if ref:
-        ax.axhline(66.39,color=GRAY,lw=1.2,ls=':'); ax.text(0.00042,66.39+0.35,'pre-QAA 2-bit (no fine-tuning)',color=SUB,fontsize=8)
-        ax.set_ylim(64,82)
-        ax.annotate('LR = 0, alternating mode: 49.79',xy=(0.0004,64),xytext=(0.00042,64.7),color=SUB,fontsize=8)
+        ax.axhline(PRE,color=GRAY,lw=1.2,ls=':'); ax.text(0.00042,PRE+0.35,'pre-QAA 2-bit (no fine-tuning)',color=SUB,fontsize=8)
+        ax.set_ylim(PRE-2.4,82)
+        ax.annotate(f'LR = 0, alternating mode: {LR0:.2f}',xy=(0.0004,PRE-2.4),xytext=(0.00042,PRE-1.7),color=SUB,fontsize=8)
         b=m[1]; ax.annotate(f'{b[0]:.2f}',xy=(0.001,b[0]),xytext=(0.00085,b[0]+1.3),color=INK,fontsize=8)
     else:
         ax.set_ylim(80,92)

@@ -1,0 +1,6 @@
+substitute,attack,target,asr_percent
+4bit_QAA_13151,pgd,resnet18,35.32
+4bit_QAA_13151,pgd,resnet50,38.51
+4bit_QAA_13151,pgd,vgg19_bn,69.07
+4bit_QAA_13151,pgd,densenet121,35.61
+4bit_QAA_13151,pgd,mobilenet_v2,91.67

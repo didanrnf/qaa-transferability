@@ -1,7 +1,8 @@
 """2단계 분석 공통 함수 (CIFAR-10 폴더에서 실행)
 
 - 대체 모델 로딩은 utils.load_model 의 apot 분기와 같은 방식으로 만든다.
-- 입력은 [0,1] 범위이고, 공격·평가와 같은 정규화(std 0.2023...)를 모델 앞에 붙인다.
+- 입력은 [0,1] 범위이고, 정규화를 모델 앞에 붙인다. 대체 모델은 학습·공격과 같은 STD를 쓴다.
+  타겟 모델은 원 코드 evaluate.py 와 같은 STD(기본) 또는 타겟의 학습 시 값 TARGET_STD 를 고를 수 있다.
 """
 import os
 import torch
@@ -11,14 +12,15 @@ from models.apot import resnet56_cifar
 from models.apot.quant_layer import QuantConv2d, weight_quantize_fn, build_power_value, act_quantization
 
 MEAN = (0.4914, 0.4822, 0.4465)
-STD = (0.2023, 0.1994, 0.2010)   # attack.py / evaluate.py 와 동일
+STD = (0.2023, 0.1994, 0.2010)          # 대체 모델의 학습·공격에 쓰는 값. 원 코드 evaluate.py 는 타겟에도 이 값을 쓴다
+TARGET_STD = (0.2471, 0.2435, 0.2616)   # 타겟 모델(PyTorch_CIFAR10)의 학습 시 값
 
 
 class Normalize(nn.Module):
-    def __init__(self):
+    def __init__(self, std=STD):
         super().__init__()
         self.register_buffer('mean', torch.tensor(MEAN).view(1, 3, 1, 1))
-        self.register_buffer('std', torch.tensor(STD).view(1, 3, 1, 1))
+        self.register_buffer('std', torch.tensor(std).view(1, 3, 1, 1))
 
     def forward(self, x):
         return (x - self.mean) / self.std

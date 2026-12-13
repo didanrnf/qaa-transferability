@@ -1,0 +1,17 @@
+target,norm,clean_acc_percent,n_clean_correct
+resnet34,orig,92.62,9262
+resnet34,fixed,93.33,9333
+vgg11_bn,orig,91.33,9133
+vgg11_bn,fixed,92.39,9239
+vgg13_bn,orig,93.78,9378
+vgg13_bn,fixed,94.21,9421
+vgg16_bn,orig,93.45,9345
+vgg16_bn,fixed,93.99,9399
+densenet161,orig,93.06,9306
+densenet161,fixed,94.07,9407
+densenet169,orig,93.42,9342
+densenet169,fixed,94.05,9405
+googlenet,orig,92.20,9220
+googlenet,fixed,92.83,9283
+inception_v3,orig,93.35,9335
+inception_v3,fixed,93.74,9374

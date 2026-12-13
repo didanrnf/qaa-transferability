@@ -1,0 +1,16 @@
+=> Building model...
+float: False, self.stochastic: False
+save dir: ./checkpoints/apot/resnet56_2bit
+=> loading pre-trained model
+init: loaded 344 tensors (58 / 58 conv·fc weights) from checkpoints\apot\resnet56_32bit\model_best.pth.tar
+=> loading cifar10 data...
+iter schedule: cos_iter total_iters=11730 end_ratio=0.0 drop_at=0.5
+LR 0.04000  Epoch: [0][0/391]	Time 8.268 (8.268)	Data 7.010 (7.010)	Loss 2.8215 (2.8215)	Prec 10.938% (10.938%)
+LR 0.03999  Epoch: [0][100/391]	Time 0.087 (0.167)	Data 0.001 (0.070)	Loss nan (nan)	Prec 14.844% (10.094%)
+LR 0.03997  Epoch: [0][200/391]	Time 0.088 (0.128)	Data 0.001 (0.035)	Loss nan (nan)	Prec 6.250% (10.001%)
+LR 0.03994  Epoch: [0][300/391]	Time 0.094 (0.115)	Data 0.002 (0.024)	Loss nan (nan)	Prec 7.031% (10.013%)
+Test: [0/100]	Time 6.552 (6.552)	Loss nan (nan)	Prec 10.000% (10.000%)
+ * Prec 10.000% 
+test_acc: 10.0, epoch: 0
+best acc: 10.000000
+clipping threshold weight alpha: nan, activation alpha: nan

@@ -1,8 +1,20 @@
+"""2단계 그림: fig_interventions.png (개입 실험), fig_alignment.png (기울기 정렬과 성공률).
+usage: python make_stage2_figs.py <results/stage2> <출력 폴더> [<results/stage1>] [<results/stage8>]
+  네 번째 인자를 주면 8단계의 대조군(공개 설정 재학습 모델의 BN만 재계산, 1316xbn)을 개입 그림에 더한다.
+  2-bit QAA 전 모델의 기준선은 <results/stage1>/../presentation/p0_default_and_epochs.csv 에서 읽는다.
+"""
 import sys, pandas as pd, numpy as np, matplotlib
 matplotlib.use('Agg'); import matplotlib.pyplot as plt
 res, out = sys.argv[1], sys.argv[2]
+__import__('os').makedirs(out, exist_ok=True)   # 출력 폴더가 없으면 만든다
 res1 = sys.argv[3] if len(sys.argv) > 3 else res   # 1단계 CSV 폴더
-d=pd.concat([pd.read_csv(f'{res1}/results_s1{x}.csv') for x in 'ABC']+[pd.read_csv(f'{res}/results_s2.csv')])
+res8 = sys.argv[4] if len(sys.argv) > 4 else None  # 8단계 CSV 폴더 (results_s8_bn16.csv: 재학습 모델의 BN만 재계산한 대조군)
+def pre2(folder):
+    """2-bit QAA 전 모델(저비트 모드만)의 PGD 전이 성공률: 발표 이전 결과 CSV에서 읽는다."""
+    p=pd.read_csv(f'{folder}/p0_default_and_epochs.csv'); p=p[(p.substitute=='2bit_preQAA')&(p.attack=='pgd')]
+    return p.drop_duplicates('target').asr_percent.mean()
+PRE=pre2(f'{res1}/../presentation')
+d=pd.concat([pd.read_csv(f'{res1}/results_s1{x}.csv') for x in 'ABC']+[pd.read_csv(f'{res}/results_s2.csv')]+([pd.read_csv(f'{res8}/results_s8_bn16.csv')] if res8 else []))
 d['id']=d.substitute.str.replace('2bit_QAA_','')
 asr=d.groupby('id').asr_percent.mean()
 m=pd.read_csv(f'{res}/stage2_metrics.csv'); m=m[m.id!='targets_pairwise'].copy(); m['asr']=m.id.map(asr)
@@ -16,6 +28,7 @@ groups=[('No fine-tuning (pre-QAA 2-bit weights)',[('alternating-mode attack','s
         ('Default fine-tuning (LR 0.04 constant)',[('final weights (seeds 1-5)','',ids('01',range(1,6)),ORANGE),
                                                   ('+ BN recalibration','',ids('01',range(1,6),'bn'),GREEN),
                                                   ('retrained, final weights (seeds 1-3)','',ids('16',range(1,4)),ORANGE),
+                                                  ]+([('retrained + BN recalibration','',ids('16',range(1,4),'bn'),GREEN)] if res8 else [])+[
                                                   ('average of last 195 updates','',ids('16',range(1,4),'avg'),BLUE),
                                                   ('average + BN recalibration','',ids('16',range(1,4),'avgbn'),BLUE)]),
         ('Small step size',[('cos_iter (0.04 → 0)','',ids('00',range(1,6)),BLUE),
@@ -36,7 +49,7 @@ for t,(lab,v) in zip(ax.get_yticklabels(),rows):
     if v is None: t.set_fontweight('bold'); t.set_color(INK)
     else: t.set_fontsize(8.5)
 ax.tick_params(axis='y',length=0); ax.spines['left'].set_visible(False)
-ax.axvline(66.39,color=GRAY,lw=1,ls=':'); ax.text(66.0,n+0.35,'pre-QAA, 2-bit only (66.39)',fontsize=7.5,color=SUB,ha='right')
+ax.axvline(PRE,color=GRAY,lw=1,ls=':'); ax.text(PRE-0.4,n+0.35,f'pre-QAA, 2-bit only ({PRE:.2f})',fontsize=7.5,color=SUB,ha='right')
 ax.set_xlim(45,82); ax.set_ylim(0.3,n+0.6)
 ax.set_xlabel('Transfer ASR (%), mean ± SD, PGD, 5 targets'); ax.grid(axis='x',color=GRID,lw=0.8); ax.set_axisbelow(True)
 fig.tight_layout(rect=(0,0,0.88,1)); fig.savefig(f'{out}/fig_interventions.png',dpi=300); plt.close(fig)

@@ -1,0 +1,415 @@
+=> Building model...
+float: False, self.stochastic: False
+save dir: ./checkpoints/apot/resnet56_2bit
+=> loading pre-trained model
+init: loaded 456 tensors (58 / 58 conv·fc weights) from checkpoints\apot\resnet56_3bit\model_best.pth.tar
+=> loading cifar10 data...
+iter schedule: cos_iter total_iters=11730 end_ratio=0.0 drop_at=0.5
+LR 0.04000  Epoch: [0][0/391]	Time 7.859 (7.859)	Data 6.943 (6.943)	Loss 0.7689 (0.7689)	Prec 78.906% (78.906%)
+LR 0.03999  Epoch: [0][100/391]	Time 0.121 (0.211)	Data 0.001 (0.069)	Loss 0.4496 (0.6316)	Prec 85.156% (78.697%)
+LR 0.03997  Epoch: [0][200/391]	Time 0.115 (0.168)	Data 0.001 (0.035)	Loss 0.4319 (0.5603)	Prec 84.375% (80.924%)
+LR 0.03994  Epoch: [0][300/391]	Time 0.127 (0.154)	Data 0.001 (0.024)	Loss 0.4073 (0.5243)	Prec 87.500% (82.145%)
+Test: [0/100]	Time 6.574 (6.574)	Loss 0.5600 (0.5600)	Prec 80.000% (80.000%)
+ * Prec 80.030% 
+test_acc: 80.03, epoch: 0
+best acc: 80.030000
+clipping threshold weight alpha: 2.617000, activation alpha: 2.907000
+clipping threshold weight alpha: 2.556000, activation alpha: 2.719000
+clipping threshold weight alpha: 2.622000, activation alpha: 3.667000
+clipping threshold weight alpha: 2.543000, activation alpha: 3.152000
+clipping threshold weight alpha: 2.617000, activation alpha: 4.183000
+clipping threshold weight alpha: 2.598000, activation alpha: 3.476000
+clipping threshold weight alpha: 2.651000, activation alpha: 4.249000
+clipping threshold weight alpha: 0.162000, activation alpha: 3.959000
+clipping threshold weight alpha: 2.589000, activation alpha: 4.273000
+clipping threshold weight alpha: 2.549000, activation alpha: 3.652000
+clipping threshold weight alpha: 2.649000, activation alpha: 4.239000
+clipping threshold weight alpha: 2.646000, activation alpha: 4.079000
+clipping threshold weight alpha: 2.629000, activation alpha: 4.034000
+clipping threshold weight alpha: 1.915000, activation alpha: 3.476000
+clipping threshold weight alpha: 2.477000, activation alpha: 3.824000
+clipping threshold weight alpha: 2.595000, activation alpha: 3.057000
+clipping threshold weight alpha: 2.189000, activation alpha: 3.950000
+clipping threshold weight alpha: 2.461000, activation alpha: 2.202000
+clipping threshold weight alpha: 1.926000, activation alpha: 3.541000
+clipping threshold weight alpha: 1.940000, activation alpha: 1.721000
+clipping threshold weight alpha: 0.398000, activation alpha: 3.172000
+clipping threshold weight alpha: 2.516000, activation alpha: 3.997000
+clipping threshold weight alpha: 2.524000, activation alpha: 3.244000
+clipping threshold weight alpha: 2.541000, activation alpha: 4.012000
+clipping threshold weight alpha: 2.548000, activation alpha: 3.311000
+clipping threshold weight alpha: 2.567000, activation alpha: 3.988000
+clipping threshold weight alpha: 2.620000, activation alpha: 3.345000
+clipping threshold weight alpha: 2.527000, activation alpha: 4.199000
+clipping threshold weight alpha: 2.598000, activation alpha: 3.534000
+clipping threshold weight alpha: 2.677000, activation alpha: 4.268000
+clipping threshold weight alpha: 2.658000, activation alpha: 4.172000
+clipping threshold weight alpha: 2.684000, activation alpha: 4.224000
+clipping threshold weight alpha: 2.665000, activation alpha: 3.893000
+clipping threshold weight alpha: 2.652000, activation alpha: 4.280000
+clipping threshold weight alpha: 2.643000, activation alpha: 4.241000
+clipping threshold weight alpha: 2.702000, activation alpha: 4.344000
+clipping threshold weight alpha: 2.663000, activation alpha: 4.072000
+clipping threshold weight alpha: 1.712000, activation alpha: 3.592000
+clipping threshold weight alpha: 1.624000, activation alpha: 1.332000
+clipping threshold weight alpha: -0.687000, activation alpha: 3.498000
+clipping threshold weight alpha: 2.218000, activation alpha: 3.498000
+clipping threshold weight alpha: 2.283000, activation alpha: 1.787000
+clipping threshold weight alpha: 2.240000, activation alpha: 3.514000
+clipping threshold weight alpha: 2.339000, activation alpha: 1.885000
+clipping threshold weight alpha: 2.262000, activation alpha: 3.748000
+clipping threshold weight alpha: 2.428000, activation alpha: 2.181000
+clipping threshold weight alpha: 2.346000, activation alpha: 3.884000
+clipping threshold weight alpha: 2.454000, activation alpha: 2.224000
+clipping threshold weight alpha: 2.283000, activation alpha: 3.812000
+clipping threshold weight alpha: 2.592000, activation alpha: 2.326000
+clipping threshold weight alpha: 2.409000, activation alpha: 4.099000
+clipping threshold weight alpha: 2.569000, activation alpha: 2.804000
+clipping threshold weight alpha: 2.546000, activation alpha: 4.279000
+clipping threshold weight alpha: 2.650000, activation alpha: 3.322000
+clipping threshold weight alpha: 2.211000, activation alpha: 3.892000
+clipping threshold weight alpha: 2.753000, activation alpha: 2.343000
+LR 0.03989  Epoch: [1][0/391]	Time 7.172 (7.172)	Data 6.833 (6.833)	Loss 0.6885 (0.6885)	Prec 77.344% (77.344%)
+LR 0.03983  Epoch: [1][100/391]	Time 0.099 (0.165)	Data 0.001 (0.068)	Loss 0.3367 (0.4171)	Prec 87.500% (85.473%)
+LR 0.03975  Epoch: [1][200/391]	Time 0.099 (0.130)	Data 0.001 (0.035)	Loss 0.2784 (0.4080)	Prec 91.406% (85.673%)
+LR 0.03966  Epoch: [1][300/391]	Time 0.094 (0.118)	Data 0.001 (0.023)	Loss 0.5353 (0.4093)	Prec 82.812% (85.673%)
+Test: [0/100]	Time 6.313 (6.313)	Loss 0.6624 (0.6624)	Prec 77.000% (77.000%)
+ * Prec 80.490% 
+test_acc: 80.49, epoch: 1
+best acc: 80.490000
+LR 0.03956  Epoch: [2][0/391]	Time 7.037 (7.037)	Data 6.804 (6.804)	Loss 0.4898 (0.4898)	Prec 80.469% (80.469%)
+LR 0.03944  Epoch: [2][100/391]	Time 0.095 (0.165)	Data 0.000 (0.068)	Loss 0.4135 (0.3822)	Prec 85.938% (86.324%)
+LR 0.03931  Epoch: [2][200/391]	Time 0.095 (0.129)	Data 0.000 (0.034)	Loss 0.4242 (0.3819)	Prec 85.156% (86.423%)
+LR 0.03916  Epoch: [2][300/391]	Time 0.094 (0.117)	Data 0.001 (0.023)	Loss 0.4316 (0.3809)	Prec 82.812% (86.532%)
+Test: [0/100]	Time 6.127 (6.127)	Loss 0.5946 (0.5946)	Prec 83.000% (83.000%)
+ * Prec 80.710% 
+test_acc: 80.71, epoch: 2
+best acc: 80.710000
+LR 0.03902  Epoch: [3][0/391]	Time 7.086 (7.086)	Data 6.812 (6.812)	Loss 0.3210 (0.3210)	Prec 88.281% (88.281%)
+LR 0.03885  Epoch: [3][100/391]	Time 0.095 (0.164)	Data 0.001 (0.068)	Loss 0.3170 (0.3551)	Prec 88.281% (87.740%)
+LR 0.03866  Epoch: [3][200/391]	Time 0.097 (0.128)	Data 0.000 (0.034)	Loss 0.2157 (0.3507)	Prec 92.969% (87.842%)
+LR 0.03846  Epoch: [3][300/391]	Time 0.095 (0.117)	Data 0.000 (0.023)	Loss 0.2033 (0.3551)	Prec 93.750% (87.775%)
+Test: [0/100]	Time 5.999 (5.999)	Loss 0.4834 (0.4834)	Prec 82.000% (82.000%)
+ * Prec 83.920% 
+test_acc: 83.92, epoch: 3
+best acc: 83.920000
+LR 0.03827  Epoch: [4][0/391]	Time 6.996 (6.996)	Data 6.674 (6.674)	Loss 0.3367 (0.3367)	Prec 89.844% (89.844%)
+LR 0.03804  Epoch: [4][100/391]	Time 0.097 (0.162)	Data 0.000 (0.067)	Loss 0.3889 (0.3198)	Prec 88.281% (88.900%)
+LR 0.03781  Epoch: [4][200/391]	Time 0.101 (0.127)	Data 0.000 (0.034)	Loss 0.2687 (0.3304)	Prec 92.188% (88.479%)
+LR 0.03756  Epoch: [4][300/391]	Time 0.103 (0.116)	Data 0.001 (0.023)	Loss 0.2840 (0.3381)	Prec 87.500% (88.240%)
+Test: [0/100]	Time 6.002 (6.002)	Loss 0.4912 (0.4912)	Prec 83.000% (83.000%)
+ * Prec 84.240% 
+test_acc: 84.24, epoch: 4
+best acc: 84.240000
+LR 0.03732  Epoch: [5][0/391]	Time 7.347 (7.347)	Data 7.119 (7.119)	Loss 0.3232 (0.3232)	Prec 88.281% (88.281%)
+LR 0.03704  Epoch: [5][100/391]	Time 0.086 (0.173)	Data 0.000 (0.071)	Loss 0.2023 (0.3087)	Prec 92.969% (89.148%)
+LR 0.03676  Epoch: [5][200/391]	Time 0.100 (0.132)	Data 0.002 (0.036)	Loss 0.3727 (0.3145)	Prec 83.594% (89.020%)
+LR 0.03646  Epoch: [5][300/391]	Time 0.098 (0.119)	Data 0.000 (0.024)	Loss 0.3254 (0.3201)	Prec 89.844% (88.876%)
+Test: [0/100]	Time 6.091 (6.091)	Loss 0.4841 (0.4841)	Prec 84.000% (84.000%)
+ * Prec 84.110% 
+test_acc: 84.11, epoch: 5
+best acc: 84.240000
+LR 0.03618  Epoch: [6][0/391]	Time 7.142 (7.142)	Data 6.806 (6.806)	Loss 0.3277 (0.3277)	Prec 89.062% (89.062%)
+LR 0.03586  Epoch: [6][100/391]	Time 0.096 (0.164)	Data 0.000 (0.068)	Loss 0.2611 (0.3050)	Prec 93.750% (89.527%)
+LR 0.03552  Epoch: [6][200/391]	Time 0.094 (0.129)	Data 0.000 (0.034)	Loss 0.2597 (0.3048)	Prec 92.969% (89.478%)
+LR 0.03518  Epoch: [6][300/391]	Time 0.097 (0.118)	Data 0.001 (0.023)	Loss 0.2537 (0.3086)	Prec 93.750% (89.319%)
+Test: [0/100]	Time 6.244 (6.244)	Loss 0.3752 (0.3752)	Prec 88.000% (88.000%)
+ * Prec 84.550% 
+test_acc: 84.55, epoch: 6
+best acc: 84.550000
+LR 0.03486  Epoch: [7][0/391]	Time 7.031 (7.031)	Data 6.783 (6.783)	Loss 0.3625 (0.3625)	Prec 88.281% (88.281%)
+LR 0.03450  Epoch: [7][100/391]	Time 0.096 (0.164)	Data 0.001 (0.068)	Loss 0.3358 (0.2990)	Prec 89.844% (89.875%)
+LR 0.03412  Epoch: [7][200/391]	Time 0.109 (0.130)	Data 0.001 (0.034)	Loss 0.2195 (0.3013)	Prec 90.625% (89.653%)
+LR 0.03374  Epoch: [7][300/391]	Time 0.097 (0.119)	Data 0.001 (0.023)	Loss 0.2960 (0.2954)	Prec 90.625% (89.789%)
+Test: [0/100]	Time 6.375 (6.375)	Loss 0.3649 (0.3649)	Prec 90.000% (90.000%)
+ * Prec 85.710% 
+test_acc: 85.71, epoch: 7
+best acc: 85.710000
+LR 0.03338  Epoch: [8][0/391]	Time 6.950 (6.950)	Data 6.743 (6.743)	Loss 0.3051 (0.3051)	Prec 89.844% (89.844%)
+LR 0.03298  Epoch: [8][100/391]	Time 0.096 (0.163)	Data 0.000 (0.067)	Loss 0.2107 (0.2830)	Prec 92.188% (90.192%)
+LR 0.03256  Epoch: [8][200/391]	Time 0.096 (0.129)	Data 0.000 (0.034)	Loss 0.3166 (0.2849)	Prec 89.062% (90.225%)
+LR 0.03214  Epoch: [8][300/391]	Time 0.098 (0.118)	Data 0.000 (0.023)	Loss 0.3871 (0.2863)	Prec 88.281% (90.150%)
+Test: [0/100]	Time 6.352 (6.352)	Loss 0.3699 (0.3699)	Prec 88.000% (88.000%)
+ * Prec 84.790% 
+test_acc: 84.79, epoch: 8
+best acc: 85.710000
+LR 0.03175  Epoch: [9][0/391]	Time 7.318 (7.318)	Data 6.930 (6.930)	Loss 0.2889 (0.2889)	Prec 90.625% (90.625%)
+LR 0.03131  Epoch: [9][100/391]	Time 0.097 (0.166)	Data 0.001 (0.069)	Loss 0.2622 (0.2689)	Prec 91.406% (90.664%)
+LR 0.03087  Epoch: [9][200/391]	Time 0.097 (0.131)	Data 0.001 (0.035)	Loss 0.3065 (0.2789)	Prec 89.062% (90.365%)
+LR 0.03041  Epoch: [9][300/391]	Time 0.094 (0.119)	Data 0.001 (0.024)	Loss 0.1722 (0.2789)	Prec 94.531% (90.345%)
+Test: [0/100]	Time 6.097 (6.097)	Loss 0.3487 (0.3487)	Prec 91.000% (91.000%)
+ * Prec 86.620% 
+test_acc: 86.62, epoch: 9
+best acc: 86.620000
+LR 0.03000  Epoch: [10][0/391]	Time 7.048 (7.048)	Data 6.697 (6.697)	Loss 0.2121 (0.2121)	Prec 94.531% (94.531%)
+LR 0.02953  Epoch: [10][100/391]	Time 0.099 (0.165)	Data 0.000 (0.067)	Loss 0.2196 (0.2467)	Prec 92.969% (91.692%)
+LR 0.02905  Epoch: [10][200/391]	Time 0.111 (0.130)	Data 0.001 (0.034)	Loss 0.3243 (0.2587)	Prec 89.062% (91.154%)
+LR 0.02857  Epoch: [10][300/391]	Time 0.100 (0.119)	Data 0.001 (0.023)	Loss 0.2480 (0.2647)	Prec 94.531% (90.921%)
+Test: [0/100]	Time 6.065 (6.065)	Loss 0.2931 (0.2931)	Prec 91.000% (91.000%)
+ * Prec 87.360% 
+test_acc: 87.36, epoch: 10
+best acc: 87.360000
+clipping threshold weight alpha: 2.174000, activation alpha: 2.478000
+clipping threshold weight alpha: 2.094000, activation alpha: 1.480000
+clipping threshold weight alpha: 2.152000, activation alpha: 2.687000
+clipping threshold weight alpha: 2.108000, activation alpha: 1.490000
+clipping threshold weight alpha: 2.345000, activation alpha: 3.432000
+clipping threshold weight alpha: 2.282000, activation alpha: 1.809000
+clipping threshold weight alpha: 2.428000, activation alpha: 3.074000
+clipping threshold weight alpha: 0.219000, activation alpha: 2.495000
+clipping threshold weight alpha: 2.184000, activation alpha: 3.522000
+clipping threshold weight alpha: 2.210000, activation alpha: 2.011000
+clipping threshold weight alpha: 2.449000, activation alpha: 3.044000
+clipping threshold weight alpha: 2.457000, activation alpha: 2.524000
+clipping threshold weight alpha: 2.392000, activation alpha: 2.739000
+clipping threshold weight alpha: 1.753000, activation alpha: 2.102000
+clipping threshold weight alpha: 1.804000, activation alpha: 3.251000
+clipping threshold weight alpha: 2.110000, activation alpha: 1.698000
+clipping threshold weight alpha: 1.397000, activation alpha: 3.462000
+clipping threshold weight alpha: 1.771000, activation alpha: 1.545000
+clipping threshold weight alpha: 1.153000, activation alpha: 2.997000
+clipping threshold weight alpha: 1.164000, activation alpha: 1.645000
+clipping threshold weight alpha: 0.290000, activation alpha: 2.534000
+clipping threshold weight alpha: 1.851000, activation alpha: 3.076000
+clipping threshold weight alpha: 2.120000, activation alpha: 1.363000
+clipping threshold weight alpha: 1.904000, activation alpha: 3.123000
+clipping threshold weight alpha: 2.114000, activation alpha: 1.462000
+clipping threshold weight alpha: 2.072000, activation alpha: 3.118000
+clipping threshold weight alpha: 2.309000, activation alpha: 1.688000
+clipping threshold weight alpha: 2.032000, activation alpha: 3.514000
+clipping threshold weight alpha: 2.293000, activation alpha: 1.714000
+clipping threshold weight alpha: 2.501000, activation alpha: 3.142000
+clipping threshold weight alpha: 2.485000, activation alpha: 2.812000
+clipping threshold weight alpha: 2.480000, activation alpha: 3.272000
+clipping threshold weight alpha: 2.496000, activation alpha: 2.301000
+clipping threshold weight alpha: 2.480000, activation alpha: 3.036000
+clipping threshold weight alpha: 2.467000, activation alpha: 2.940000
+clipping threshold weight alpha: 2.517000, activation alpha: 3.351000
+clipping threshold weight alpha: 2.508000, activation alpha: 2.545000
+clipping threshold weight alpha: 1.187000, activation alpha: 3.464000
+clipping threshold weight alpha: 1.180000, activation alpha: 1.416000
+clipping threshold weight alpha: -0.644000, activation alpha: 2.754000
+clipping threshold weight alpha: 1.498000, activation alpha: 2.650000
+clipping threshold weight alpha: 1.505000, activation alpha: 1.024000
+clipping threshold weight alpha: 1.448000, activation alpha: 2.856000
+clipping threshold weight alpha: 1.561000, activation alpha: 1.053000
+clipping threshold weight alpha: 1.545000, activation alpha: 3.140000
+clipping threshold weight alpha: 1.724000, activation alpha: 0.982000
+clipping threshold weight alpha: 1.493000, activation alpha: 3.196000
+clipping threshold weight alpha: 1.827000, activation alpha: 0.978000
+clipping threshold weight alpha: 1.459000, activation alpha: 3.352000
+clipping threshold weight alpha: 1.996000, activation alpha: 1.113000
+clipping threshold weight alpha: 1.692000, activation alpha: 3.539000
+clipping threshold weight alpha: 2.115000, activation alpha: 1.233000
+clipping threshold weight alpha: 1.979000, activation alpha: 3.672000
+clipping threshold weight alpha: 2.265000, activation alpha: 1.239000
+clipping threshold weight alpha: 1.540000, activation alpha: 3.684000
+clipping threshold weight alpha: 2.258000, activation alpha: 1.563000
+LR 0.02813  Epoch: [11][0/391]	Time 7.451 (7.451)	Data 7.222 (7.222)	Loss 0.2107 (0.2107)	Prec 93.750% (93.750%)
+LR 0.02764  Epoch: [11][100/391]	Time 0.096 (0.168)	Data 0.001 (0.072)	Loss 0.3368 (0.2391)	Prec 92.188% (91.716%)
+LR 0.02714  Epoch: [11][200/391]	Time 0.096 (0.132)	Data 0.001 (0.036)	Loss 0.2528 (0.2420)	Prec 91.406% (91.628%)
+LR 0.02664  Epoch: [11][300/391]	Time 0.097 (0.119)	Data 0.000 (0.024)	Loss 0.2133 (0.2462)	Prec 91.406% (91.411%)
+Test: [0/100]	Time 6.013 (6.013)	Loss 0.2325 (0.2325)	Prec 92.000% (92.000%)
+ * Prec 86.790% 
+test_acc: 86.79, epoch: 11
+best acc: 87.360000
+LR 0.02618  Epoch: [12][0/391]	Time 7.201 (7.201)	Data 6.876 (6.876)	Loss 0.2784 (0.2784)	Prec 89.844% (89.844%)
+LR 0.02566  Epoch: [12][100/391]	Time 0.094 (0.166)	Data 0.000 (0.069)	Loss 0.2025 (0.2319)	Prec 92.969% (91.731%)
+LR 0.02515  Epoch: [12][200/391]	Time 0.098 (0.130)	Data 0.000 (0.035)	Loss 0.2182 (0.2372)	Prec 94.531% (91.663%)
+LR 0.02463  Epoch: [12][300/391]	Time 0.097 (0.119)	Data 0.000 (0.023)	Loss 0.2870 (0.2364)	Prec 90.625% (91.671%)
+Test: [0/100]	Time 6.082 (6.082)	Loss 0.3393 (0.3393)	Prec 93.000% (93.000%)
+ * Prec 87.900% 
+test_acc: 87.9, epoch: 12
+best acc: 87.900000
+LR 0.02415  Epoch: [13][0/391]	Time 6.958 (6.958)	Data 6.712 (6.712)	Loss 0.1896 (0.1896)	Prec 90.625% (90.625%)
+LR 0.02363  Epoch: [13][100/391]	Time 0.099 (0.165)	Data 0.000 (0.067)	Loss 0.1499 (0.2282)	Prec 95.312% (92.033%)
+LR 0.02310  Epoch: [13][200/391]	Time 0.096 (0.130)	Data 0.000 (0.034)	Loss 0.2528 (0.2274)	Prec 91.406% (91.997%)
+LR 0.02257  Epoch: [13][300/391]	Time 0.100 (0.119)	Data 0.000 (0.023)	Loss 0.1821 (0.2292)	Prec 94.531% (91.993%)
+Test: [0/100]	Time 6.286 (6.286)	Loss 0.3917 (0.3917)	Prec 87.000% (87.000%)
+ * Prec 87.190% 
+test_acc: 87.19, epoch: 13
+best acc: 87.900000
+LR 0.02209  Epoch: [14][0/391]	Time 7.426 (7.426)	Data 7.060 (7.060)	Loss 0.2185 (0.2185)	Prec 92.969% (92.969%)
+LR 0.02155  Epoch: [14][100/391]	Time 0.097 (0.168)	Data 0.001 (0.071)	Loss 0.1771 (0.2130)	Prec 93.750% (92.744%)
+LR 0.02102  Epoch: [14][200/391]	Time 0.096 (0.133)	Data 0.001 (0.036)	Loss 0.1932 (0.2149)	Prec 94.531% (92.685%)
+LR 0.02048  Epoch: [14][300/391]	Time 0.097 (0.120)	Data 0.002 (0.024)	Loss 0.1520 (0.2141)	Prec 95.312% (92.603%)
+Test: [0/100]	Time 6.051 (6.051)	Loss 0.2821 (0.2821)	Prec 93.000% (93.000%)
+ * Prec 88.340% 
+test_acc: 88.34, epoch: 14
+best acc: 88.340000
+LR 0.01999  Epoch: [15][0/391]	Time 7.042 (7.042)	Data 6.812 (6.812)	Loss 0.2021 (0.2021)	Prec 92.969% (92.969%)
+LR 0.01946  Epoch: [15][100/391]	Time 0.098 (0.163)	Data 0.000 (0.068)	Loss 0.1281 (0.2022)	Prec 94.531% (92.915%)
+LR 0.01892  Epoch: [15][200/391]	Time 0.096 (0.131)	Data 0.001 (0.034)	Loss 0.2110 (0.2042)	Prec 90.625% (92.953%)
+LR 0.01839  Epoch: [15][300/391]	Time 0.098 (0.119)	Data 0.000 (0.023)	Loss 0.2080 (0.2088)	Prec 93.750% (92.795%)
+Test: [0/100]	Time 6.076 (6.076)	Loss 0.2700 (0.2700)	Prec 90.000% (90.000%)
+ * Prec 88.920% 
+test_acc: 88.92, epoch: 15
+best acc: 88.920000
+LR 0.01790  Epoch: [16][0/391]	Time 7.011 (7.011)	Data 6.688 (6.688)	Loss 0.1846 (0.1846)	Prec 91.406% (91.406%)
+LR 0.01737  Epoch: [16][100/391]	Time 0.098 (0.164)	Data 0.000 (0.067)	Loss 0.2093 (0.1905)	Prec 91.406% (93.247%)
+LR 0.01684  Epoch: [16][200/391]	Time 0.105 (0.130)	Data 0.001 (0.034)	Loss 0.1949 (0.1948)	Prec 94.531% (93.167%)
+LR 0.01631  Epoch: [16][300/391]	Time 0.096 (0.118)	Data 0.000 (0.023)	Loss 0.1842 (0.1943)	Prec 94.531% (93.182%)
+Test: [0/100]	Time 6.096 (6.096)	Loss 0.1952 (0.1952)	Prec 94.000% (94.000%)
+ * Prec 88.170% 
+test_acc: 88.17, epoch: 16
+best acc: 88.920000
+LR 0.01584  Epoch: [17][0/391]	Time 6.998 (6.998)	Data 6.732 (6.732)	Loss 0.1816 (0.1816)	Prec 95.312% (95.312%)
+LR 0.01531  Epoch: [17][100/391]	Time 0.097 (0.164)	Data 0.000 (0.067)	Loss 0.1170 (0.1758)	Prec 96.875% (93.959%)
+LR 0.01480  Epoch: [17][200/391]	Time 0.098 (0.130)	Data 0.000 (0.034)	Loss 0.2595 (0.1809)	Prec 89.844% (93.727%)
+LR 0.01428  Epoch: [17][300/391]	Time 0.099 (0.118)	Data 0.001 (0.023)	Loss 0.2076 (0.1841)	Prec 92.969% (93.581%)
+Test: [0/100]	Time 6.037 (6.037)	Loss 0.3053 (0.3053)	Prec 90.000% (90.000%)
+ * Prec 89.480% 
+test_acc: 89.48, epoch: 17
+best acc: 89.480000
+LR 0.01381  Epoch: [18][0/391]	Time 7.112 (7.112)	Data 6.767 (6.767)	Loss 0.1237 (0.1237)	Prec 95.312% (95.312%)
+LR 0.01331  Epoch: [18][100/391]	Time 0.100 (0.164)	Data 0.000 (0.068)	Loss 0.1888 (0.1685)	Prec 92.969% (94.114%)
+LR 0.01281  Epoch: [18][200/391]	Time 0.100 (0.130)	Data 0.001 (0.034)	Loss 0.0937 (0.1720)	Prec 98.438% (94.069%)
+LR 0.01231  Epoch: [18][300/391]	Time 0.092 (0.118)	Data 0.000 (0.023)	Loss 0.2498 (0.1743)	Prec 88.281% (93.950%)
+Test: [0/100]	Time 6.113 (6.113)	Loss 0.2807 (0.2807)	Prec 92.000% (92.000%)
+ * Prec 89.250% 
+test_acc: 89.25, epoch: 18
+best acc: 89.480000
+LR 0.01186  Epoch: [19][0/391]	Time 6.962 (6.962)	Data 6.674 (6.674)	Loss 0.1131 (0.1131)	Prec 95.312% (95.312%)
+LR 0.01137  Epoch: [19][100/391]	Time 0.099 (0.164)	Data 0.000 (0.067)	Loss 0.2026 (0.1657)	Prec 91.406% (94.175%)
+LR 0.01089  Epoch: [19][200/391]	Time 0.100 (0.130)	Data 0.000 (0.034)	Loss 0.1241 (0.1627)	Prec 95.312% (94.298%)
+LR 0.01042  Epoch: [19][300/391]	Time 0.098 (0.118)	Data 0.002 (0.023)	Loss 0.1669 (0.1637)	Prec 96.094% (94.267%)
+Test: [0/100]	Time 6.074 (6.074)	Loss 0.2836 (0.2836)	Prec 91.000% (91.000%)
+ * Prec 89.470% 
+test_acc: 89.47, epoch: 19
+best acc: 89.480000
+LR 0.01000  Epoch: [20][0/391]	Time 7.095 (7.095)	Data 6.771 (6.771)	Loss 0.1088 (0.1088)	Prec 92.969% (92.969%)
+LR 0.00954  Epoch: [20][100/391]	Time 0.095 (0.164)	Data 0.000 (0.068)	Loss 0.1973 (0.1572)	Prec 94.531% (94.330%)
+LR 0.00908  Epoch: [20][200/391]	Time 0.097 (0.130)	Data 0.000 (0.034)	Loss 0.1380 (0.1585)	Prec 95.312% (94.395%)
+LR 0.00864  Epoch: [20][300/391]	Time 0.097 (0.118)	Data 0.001 (0.023)	Loss 0.0695 (0.1539)	Prec 98.438% (94.560%)
+Test: [0/100]	Time 5.993 (5.993)	Loss 0.2244 (0.2244)	Prec 93.000% (93.000%)
+ * Prec 89.410% 
+test_acc: 89.41, epoch: 20
+best acc: 89.480000
+clipping threshold weight alpha: 2.017000, activation alpha: 2.423000
+clipping threshold weight alpha: 1.964000, activation alpha: 1.408000
+clipping threshold weight alpha: 1.984000, activation alpha: 2.331000
+clipping threshold weight alpha: 1.961000, activation alpha: 1.421000
+clipping threshold weight alpha: 2.216000, activation alpha: 3.099000
+clipping threshold weight alpha: 2.164000, activation alpha: 1.653000
+clipping threshold weight alpha: 2.319000, activation alpha: 2.638000
+clipping threshold weight alpha: 0.185000, activation alpha: 1.928000
+clipping threshold weight alpha: 2.044000, activation alpha: 3.275000
+clipping threshold weight alpha: 2.077000, activation alpha: 1.593000
+clipping threshold weight alpha: 2.353000, activation alpha: 2.708000
+clipping threshold weight alpha: 2.363000, activation alpha: 2.023000
+clipping threshold weight alpha: 2.285000, activation alpha: 2.341000
+clipping threshold weight alpha: 1.678000, activation alpha: 1.594000
+clipping threshold weight alpha: 1.619000, activation alpha: 2.951000
+clipping threshold weight alpha: 1.937000, activation alpha: 1.520000
+clipping threshold weight alpha: 1.233000, activation alpha: 3.173000
+clipping threshold weight alpha: 1.604000, activation alpha: 1.491000
+clipping threshold weight alpha: 1.008000, activation alpha: 2.769000
+clipping threshold weight alpha: 1.063000, activation alpha: 1.572000
+clipping threshold weight alpha: 0.284000, activation alpha: 2.404000
+clipping threshold weight alpha: 1.666000, activation alpha: 2.883000
+clipping threshold weight alpha: 1.947000, activation alpha: 1.296000
+clipping threshold weight alpha: 1.698000, activation alpha: 2.938000
+clipping threshold weight alpha: 1.963000, activation alpha: 1.322000
+clipping threshold weight alpha: 1.923000, activation alpha: 2.851000
+clipping threshold weight alpha: 2.190000, activation alpha: 1.440000
+clipping threshold weight alpha: 1.845000, activation alpha: 3.357000
+clipping threshold weight alpha: 2.164000, activation alpha: 1.395000
+clipping threshold weight alpha: 2.414000, activation alpha: 2.736000
+clipping threshold weight alpha: 2.398000, activation alpha: 2.286000
+clipping threshold weight alpha: 2.380000, activation alpha: 2.890000
+clipping threshold weight alpha: 2.403000, activation alpha: 1.825000
+clipping threshold weight alpha: 2.395000, activation alpha: 2.602000
+clipping threshold weight alpha: 2.383000, activation alpha: 2.413000
+clipping threshold weight alpha: 2.416000, activation alpha: 3.026000
+clipping threshold weight alpha: 2.434000, activation alpha: 2.026000
+clipping threshold weight alpha: 1.079000, activation alpha: 3.309000
+clipping threshold weight alpha: 1.102000, activation alpha: 1.502000
+clipping threshold weight alpha: -0.638000, activation alpha: 2.721000
+clipping threshold weight alpha: 1.341000, activation alpha: 2.568000
+clipping threshold weight alpha: 1.354000, activation alpha: 0.941000
+clipping threshold weight alpha: 1.291000, activation alpha: 2.750000
+clipping threshold weight alpha: 1.370000, activation alpha: 0.968000
+clipping threshold weight alpha: 1.369000, activation alpha: 2.887000
+clipping threshold weight alpha: 1.533000, activation alpha: 0.964000
+clipping threshold weight alpha: 1.345000, activation alpha: 3.069000
+clipping threshold weight alpha: 1.585000, activation alpha: 0.930000
+clipping threshold weight alpha: 1.341000, activation alpha: 3.244000
+clipping threshold weight alpha: 1.757000, activation alpha: 1.063000
+clipping threshold weight alpha: 1.507000, activation alpha: 3.394000
+clipping threshold weight alpha: 1.899000, activation alpha: 0.989000
+clipping threshold weight alpha: 1.758000, activation alpha: 3.567000
+clipping threshold weight alpha: 2.093000, activation alpha: 1.015000
+clipping threshold weight alpha: 1.409000, activation alpha: 3.546000
+clipping threshold weight alpha: 2.084000, activation alpha: 1.297000
+LR 0.00824  Epoch: [21][0/391]	Time 7.039 (7.039)	Data 6.699 (6.699)	Loss 0.0523 (0.0523)	Prec 100.000% (100.000%)
+LR 0.00781  Epoch: [21][100/391]	Time 0.098 (0.164)	Data 0.001 (0.067)	Loss 0.1269 (0.1490)	Prec 95.312% (94.686%)
+LR 0.00739  Epoch: [21][200/391]	Time 0.097 (0.129)	Data 0.001 (0.034)	Loss 0.1177 (0.1442)	Prec 96.094% (94.955%)
+LR 0.00698  Epoch: [21][300/391]	Time 0.099 (0.117)	Data 0.001 (0.023)	Loss 0.0979 (0.1446)	Prec 98.438% (94.900%)
+Test: [0/100]	Time 6.087 (6.087)	Loss 0.1560 (0.1560)	Prec 98.000% (98.000%)
+ * Prec 90.370% 
+test_acc: 90.37, epoch: 21
+best acc: 90.370000
+LR 0.00661  Epoch: [22][0/391]	Time 7.285 (7.285)	Data 6.872 (6.872)	Loss 0.1257 (0.1257)	Prec 94.531% (94.531%)
+LR 0.00622  Epoch: [22][100/391]	Time 0.101 (0.166)	Data 0.000 (0.069)	Loss 0.1717 (0.1238)	Prec 92.969% (95.336%)
+LR 0.00584  Epoch: [22][200/391]	Time 0.095 (0.130)	Data 0.001 (0.035)	Loss 0.1034 (0.1268)	Prec 96.875% (95.429%)
+LR 0.00546  Epoch: [22][300/391]	Time 0.099 (0.119)	Data 0.001 (0.023)	Loss 0.1302 (0.1307)	Prec 94.531% (95.307%)
+Test: [0/100]	Time 6.004 (6.004)	Loss 0.1997 (0.1997)	Prec 96.000% (96.000%)
+ * Prec 90.430% 
+test_acc: 90.43, epoch: 22
+best acc: 90.430000
+LR 0.00513  Epoch: [23][0/391]	Time 6.965 (6.965)	Data 6.691 (6.691)	Loss 0.1024 (0.1024)	Prec 95.312% (95.312%)
+LR 0.00478  Epoch: [23][100/391]	Time 0.098 (0.162)	Data 0.000 (0.067)	Loss 0.1806 (0.1232)	Prec 94.531% (95.769%)
+LR 0.00444  Epoch: [23][200/391]	Time 0.098 (0.128)	Data 0.001 (0.034)	Loss 0.0659 (0.1292)	Prec 97.656% (95.429%)
+LR 0.00411  Epoch: [23][300/391]	Time 0.099 (0.117)	Data 0.001 (0.023)	Loss 0.1816 (0.1290)	Prec 93.750% (95.489%)
+Test: [0/100]	Time 6.562 (6.562)	Loss 0.1702 (0.1702)	Prec 96.000% (96.000%)
+ * Prec 90.860% 
+test_acc: 90.86, epoch: 23
+best acc: 90.860000
+LR 0.00382  Epoch: [24][0/391]	Time 6.990 (6.990)	Data 6.720 (6.720)	Loss 0.1437 (0.1437)	Prec 94.531% (94.531%)
+LR 0.00351  Epoch: [24][100/391]	Time 0.093 (0.163)	Data 0.000 (0.067)	Loss 0.1065 (0.1214)	Prec 95.312% (95.753%)
+LR 0.00321  Epoch: [24][200/391]	Time 0.099 (0.130)	Data 0.001 (0.034)	Loss 0.1648 (0.1203)	Prec 94.531% (95.717%)
+LR 0.00293  Epoch: [24][300/391]	Time 0.097 (0.118)	Data 0.000 (0.023)	Loss 0.0932 (0.1210)	Prec 96.094% (95.733%)
+Test: [0/100]	Time 6.444 (6.444)	Loss 0.2487 (0.2487)	Prec 95.000% (95.000%)
+ * Prec 90.730% 
+test_acc: 90.73, epoch: 24
+best acc: 90.860000
+LR 0.00268  Epoch: [25][0/391]	Time 6.928 (6.928)	Data 6.700 (6.700)	Loss 0.0743 (0.0743)	Prec 98.438% (98.438%)
+LR 0.00242  Epoch: [25][100/391]	Time 0.095 (0.163)	Data 0.001 (0.067)	Loss 0.0687 (0.1166)	Prec 98.438% (95.753%)
+LR 0.00217  Epoch: [25][200/391]	Time 0.096 (0.129)	Data 0.001 (0.034)	Loss 0.1916 (0.1156)	Prec 93.750% (95.841%)
+LR 0.00193  Epoch: [25][300/391]	Time 0.097 (0.118)	Data 0.000 (0.023)	Loss 0.1160 (0.1174)	Prec 94.531% (95.813%)
+Test: [0/100]	Time 6.102 (6.102)	Loss 0.2382 (0.2382)	Prec 94.000% (94.000%)
+ * Prec 90.740% 
+test_acc: 90.74, epoch: 25
+best acc: 90.860000
+LR 0.00173  Epoch: [26][0/391]	Time 6.974 (6.974)	Data 6.714 (6.714)	Loss 0.0875 (0.0875)	Prec 96.094% (96.094%)
+LR 0.00152  Epoch: [26][100/391]	Time 0.097 (0.164)	Data 0.000 (0.067)	Loss 0.1084 (0.1071)	Prec 95.312% (96.179%)
+LR 0.00132  Epoch: [26][200/391]	Time 0.098 (0.130)	Data 0.000 (0.034)	Loss 0.1094 (0.1076)	Prec 96.875% (96.339%)
+LR 0.00113  Epoch: [26][300/391]	Time 0.099 (0.118)	Data 0.001 (0.023)	Loss 0.0919 (0.1087)	Prec 98.438% (96.247%)
+Test: [0/100]	Time 6.072 (6.072)	Loss 0.2013 (0.2013)	Prec 95.000% (95.000%)
+ * Prec 91.230% 
+test_acc: 91.23, epoch: 26
+best acc: 91.230000
+LR 0.00098  Epoch: [27][0/391]	Time 7.078 (7.078)	Data 6.789 (6.789)	Loss 0.0905 (0.0905)	Prec 97.656% (97.656%)
+LR 0.00082  Epoch: [27][100/391]	Time 0.094 (0.164)	Data 0.001 (0.068)	Loss 0.0814 (0.1026)	Prec 96.094% (96.488%)
+LR 0.00067  Epoch: [27][200/391]	Time 0.103 (0.129)	Data 0.000 (0.034)	Loss 0.0808 (0.1034)	Prec 97.656% (96.486%)
+LR 0.00054  Epoch: [27][300/391]	Time 0.107 (0.117)	Data 0.000 (0.023)	Loss 0.0840 (0.1038)	Prec 97.656% (96.436%)
+Test: [0/100]	Time 6.117 (6.117)	Loss 0.1657 (0.1657)	Prec 96.000% (96.000%)
+ * Prec 91.440% 
+test_acc: 91.44, epoch: 27
+best acc: 91.440000
+LR 0.00044  Epoch: [28][0/391]	Time 7.032 (7.032)	Data 6.765 (6.765)	Loss 0.1025 (0.1025)	Prec 96.875% (96.875%)
+LR 0.00033  Epoch: [28][100/391]	Time 0.099 (0.163)	Data 0.001 (0.068)	Loss 0.0806 (0.1006)	Prec 96.094% (96.334%)
+LR 0.00024  Epoch: [28][200/391]	Time 0.096 (0.129)	Data 0.001 (0.034)	Loss 0.0753 (0.1008)	Prec 97.656% (96.424%)
+LR 0.00017  Epoch: [28][300/391]	Time 0.093 (0.117)	Data 0.001 (0.023)	Loss 0.1681 (0.1015)	Prec 93.750% (96.455%)
+Test: [0/100]	Time 5.997 (5.997)	Loss 0.2372 (0.2372)	Prec 93.000% (93.000%)
+ * Prec 91.220% 
+test_acc: 91.22, epoch: 28
+best acc: 91.440000
+LR 0.00011  Epoch: [29][0/391]	Time 7.075 (7.075)	Data 6.756 (6.756)	Loss 0.2813 (0.2813)	Prec 91.406% (91.406%)
+LR 0.00006  Epoch: [29][100/391]	Time 0.095 (0.164)	Data 0.001 (0.067)	Loss 0.1241 (0.1088)	Prec 96.875% (96.187%)
+LR 0.00003  Epoch: [29][200/391]	Time 0.098 (0.130)	Data 0.000 (0.034)	Loss 0.0758 (0.1051)	Prec 96.875% (96.273%)
+LR 0.00001  Epoch: [29][300/391]	Time 0.095 (0.118)	Data 0.001 (0.023)	Loss 0.1869 (0.1015)	Prec 94.531% (96.405%)
+Test: [0/100]	Time 6.046 (6.046)	Loss 0.1626 (0.1626)	Prec 97.000% (97.000%)
+ * Prec 91.110% 
+test_acc: 91.11, epoch: 29
+best acc: 91.440000

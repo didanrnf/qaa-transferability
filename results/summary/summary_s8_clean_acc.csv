@@ -1,0 +1,14 @@
+group,target,orig,fixed,diff
+default,densenet121,93.13,94.06,0.93
+default,mobilenet_v2,92.99,93.92,0.93
+default,resnet18,92.59,93.07,0.48
+default,resnet50,92.78,93.65,0.87
+default,vgg19_bn,93.27,93.96,0.69
+holdout,densenet161,93.06,94.07,1.01
+holdout,densenet169,93.42,94.05,0.63
+holdout,googlenet,92.2,92.83,0.63
+holdout,inception_v3,93.35,93.74,0.39
+holdout,resnet34,92.62,93.33,0.71
+holdout,vgg11_bn,91.33,92.39,1.06
+holdout,vgg13_bn,93.78,94.21,0.43
+holdout,vgg16_bn,93.45,93.99,0.54

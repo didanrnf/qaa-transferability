@@ -1,0 +1,14 @@
+target,norm,clean_acc_percent,n_clean_correct
+resnet18,fixed,93.07,9307
+resnet50,fixed,93.65,9365
+vgg19_bn,fixed,93.96,9396
+densenet121,fixed,94.06,9406
+mobilenet_v2,fixed,93.92,9392
+resnet34,fixed,93.33,9333
+vgg11_bn,fixed,92.39,9239
+vgg13_bn,fixed,94.21,9421
+vgg16_bn,fixed,93.99,9399
+densenet161,fixed,94.06,9406
+densenet169,fixed,94.04,9404
+googlenet,fixed,92.83,9283
+inception_v3,fixed,93.74,9374

@@ -1,6 +1,7 @@
 # 발표 이전 실험 결과 (시드 미고정)
 
 모두 2-bit ResNet-56 대체 모델, CIFAR-10. 값은 `asr_percent` (전이 공격 성공률 %).
+이 폴더의 값은 원 코드 `evaluate.py`로 평가한 값이다. 타겟의 학습 시 정규화로 다시 평가한 값은 같은 이름의 파일로 `results/fixed_norm/presentation/`에 있다(`docs/EXPERIMENTS.md` 10절).
 `*_whitebox.csv`는 적대 이미지를 새로 만든 대체 모델만 기록되어 있어 일부 모델이 빠져 있다.
 
 | 파일 | 대체 모델 (ID) | 공격 | 타겟 | 쓰인 수치 (타겟 평균, 평균 ± 표준편차) |

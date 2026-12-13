@@ -1,0 +1,16 @@
+substitute,attack,target,asr_percent
+2bit_QAA_13161bn,pgd,resnet18,58.43
+2bit_QAA_13161bn,pgd,resnet50,59.63
+2bit_QAA_13161bn,pgd,vgg19_bn,86.87
+2bit_QAA_13161bn,pgd,densenet121,56.0
+2bit_QAA_13161bn,pgd,mobilenet_v2,96.33
+2bit_QAA_13162bn,pgd,resnet18,62.24
+2bit_QAA_13162bn,pgd,resnet50,63.9
+2bit_QAA_13162bn,pgd,vgg19_bn,88.72
+2bit_QAA_13162bn,pgd,densenet121,60.21
+2bit_QAA_13162bn,pgd,mobilenet_v2,96.42
+2bit_QAA_13163bn,pgd,resnet18,62.02
+2bit_QAA_13163bn,pgd,resnet50,63.63
+2bit_QAA_13163bn,pgd,vgg19_bn,89.27
+2bit_QAA_13163bn,pgd,densenet121,59.98
+2bit_QAA_13163bn,pgd,mobilenet_v2,96.8

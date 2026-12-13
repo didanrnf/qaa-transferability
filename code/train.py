@@ -52,7 +52,7 @@ parser.add_argument('--drop_at', default=0.5, type=float,
                     help='step_iter에서 학습률을 낮추는 진행도(0~1)')
 parser.add_argument('--seed', default=None, type=int, help='지정하면 학습 난수를 고정')
 parser.add_argument('--qat_from', default='', type=str,
-                    help='32-bit 체크포인트에서 시작해 --bit 비트 양자화 모델(QAA 전 모델)을 새로 학습. '
+                    help='주어진 체크포인트(32-bit 모델 또는 더 높은 비트폭의 양자화 모델)에서 시작해 --bit 비트 양자화 모델(QAA 전 모델)을 새로 학습. '
                          '지정하면 --resume, --stochastic 을 끄고 --init 으로 사용한다. 결과: checkpoints/apot/<arch>_<bit>bit')
 parser.add_argument('--avg_last', default=0, type=int,
                     help='마지막 N번의 업데이트 직후 가중치(BN 통계 포함)를 평균해 <저장 폴더>avg 에 따로 저장 (0이면 끔)')
@@ -257,6 +257,11 @@ def train(trainloader, model, criterion, optimizer, epoch, iter_scheduler=None, 
         # compute output
         output = model(input)
         loss = criterion(output, target)
+        if not torch.isfinite(loss):
+            # 발산하면 바로 멈춘다 (NaN 모델로 뒤 단계가 돌지 않게)
+            print('[nan  ] loss is not finite at epoch {} iter {} -> stop'.format(epoch, i))
+            model.module.show_params()
+            exit(3)
 
         # measure accuracy and record loss
         prec = accuracy(output, target)[0]

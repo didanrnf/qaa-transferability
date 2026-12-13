@@ -1,0 +1,15 @@
+substitute,attack,clean_acc,whitebox_asr
+2bit_QAA_120632,pgd,0.8684,1.0
+2bit_QAA_120632,mi_fgsm,0.8684,0.999
+2bit_QAA_120633,pgd,0.8865,1.0
+2bit_QAA_120633,mi_fgsm,0.8865,0.9993
+2bit_QAA_120652,pgd,0.9071,1.0
+2bit_QAA_120652,mi_fgsm,0.9071,0.9998
+2bit_QAA_120653,pgd,0.9112,1.0
+2bit_QAA_120653,mi_fgsm,0.9112,0.9999
+2bit_QAA_1206101,pgd,0.9061,1.0
+2bit_QAA_1206101,mi_fgsm,0.9061,0.9995
+2bit_QAA_1206102,pgd,0.9091,1.0
+2bit_QAA_1206102,mi_fgsm,0.9091,0.9997
+2bit_QAA_1206103,pgd,0.9086,1.0
+2bit_QAA_1206103,mi_fgsm,0.9086,0.9998

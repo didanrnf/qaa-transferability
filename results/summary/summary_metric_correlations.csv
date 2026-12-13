@@ -1,0 +1,9 @@
+bit,n,metric,pearson,spearman
+2,53,cos_t_comb,0.867,0.661
+2,53,sign_t_comb,0.822,0.628
+2,53,acc_q,0.772,0.55
+2,53,cos_mode,-0.385,-0.419
+2,53,rel_w,-0.582,-0.636
+2,53,code_changed_pct,-0.573,-0.638
+3,9,cos_t_comb,0.823,0.8
+4,9,cos_t_comb,-0.364,-0.633

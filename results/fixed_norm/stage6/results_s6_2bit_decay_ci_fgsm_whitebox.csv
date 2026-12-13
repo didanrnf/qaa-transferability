@@ -1,0 +1,7 @@
+substitute,attack,clean_acc,whitebox_asr
+2bit_QAA_13081,ci_fgsm,0.8996,0.7224
+2bit_QAA_13082,ci_fgsm,0.9022,0.7156
+2bit_QAA_13083,ci_fgsm,0.9003,0.7345
+2bit_QAA_13091,ci_fgsm,0.8955,0.7218
+2bit_QAA_13092,ci_fgsm,0.8981,0.7329
+2bit_QAA_13093,ci_fgsm,0.8918,0.7088

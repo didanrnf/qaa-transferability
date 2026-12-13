@@ -87,7 +87,7 @@ def main():
                     help="32-bit와 QAA 전 대체 모델은 평가하지 않고 --qaa_ids 만 평가")
     ap.add_argument("--qaa_ids", nargs="+", default=["120603"])
     ap.add_argument("--device", default="0")
-    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--force", action="store_true", help="이미 있는 적대 이미지도 다시 생성 (같은 ID로 모델을 다시 학습했을 때 필요)")
     ap.add_argument("--out", default="results_matrix.csv")
     ap.add_argument("--out_whitebox", default="results_whitebox.csv")
     args = ap.parse_args()
